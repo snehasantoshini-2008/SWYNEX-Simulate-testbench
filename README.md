@@ -9,9 +9,9 @@ This repository contains the Verilog design and testbench files, simulation outp
 * `controller_logic.v` — Synthesizable Verilog module implementing the digital controller logic.
 * `controller_logic_tb.v` — Testbench developed to execute and verify all 18 test cases, including the original practice vectors and additional test scenarios.
 * `simulation.txt` — Simulation output log containing the results of the executed test cases.
-* `dump.vcd` — Value Change Dump file generated during simulation, containing signal transition information for waveform analysis.
+* `screenshot(6)` — Value Change Dump file generated during simulation, containing signal transition information for waveform analysis.
 * `validation_results.csv` — Completed validation record containing the test cases, expected results, observed outputs, and verification status.
-* `simulation_screenshot.png` — Screenshot showing the simulation results and verification evidence.
+* `screenshot(9)` — Screenshot showing the simulation results and verification evidence.
 
 ## Tools & Simulation Environment
 
